@@ -148,6 +148,7 @@ h2 { font-size: clamp(1.7rem, 3vw, 2.6rem); }
 .item-name { font-family: var(--display); font-weight: 500; font-size: 1.12rem; color: var(--cream); line-height: 1.25; }
 .item-sub { font-size: 1.04rem; font-style: italic; font-weight: 500; color: var(--cream-dim); line-height: 1.35; }
 .items a { font-size: 1rem; font-weight: 500; }
+.items .item-wide { grid-column: 1 / -1; }
 .note { font-size: 1rem; font-weight: 500; color: var(--cream-dim); margin: 0; font-style: italic; }
 
 .mailbox { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; padding: .9rem 1.1rem; border: 1px solid rgba(201, 154, 75, .5); background: rgba(var(--scrim), .55); }
@@ -382,6 +383,7 @@ body.is-static .topbar { background: rgba(var(--scrim), .97); border-bottom: 1px
         <h2 data-i18n="projets_title"></h2>
         <p class="lede long" data-i18n="projets_intro"></p>
         <ul class="items">
+          <li class="item-wide"><span class="item-cat" data-i18n="proj_book"></span><span class="item-name"><em>Un Brin de Misandrie</em></span><span class="item-sub" data-i18n="p0_sub"></span><a href="https://librairie.bod.fr/un-brin-de-misandrie-sabine-f-cisse-9782322603657" target="_blank" rel="noopener noreferrer" data-i18n="p0_link"></a></li>
           <li><span class="item-cat" data-i18n="proj_personal"></span><span class="item-name">JGC Blog</span><span class="item-sub" data-i18n="p1_sub"></span><a href="https://journalistgeocultures.com/" target="_blank" rel="noopener noreferrer" data-i18n="p1_link"></a></li>
           <li><span class="item-cat" data-i18n="proj_personal"></span><span class="item-name">JGC Studio</span><span class="item-sub" data-i18n="p2_sub"></span><a href="https://jgc-studio.com/" target="_blank" rel="noopener noreferrer" data-i18n="p2_link"></a></li>
           <li><span class="item-cat" data-i18n="proj_client"></span><span class="item-name" data-i18n="p3_title"></span><span class="item-sub" data-i18n="p3_sub"></span></li>
@@ -489,8 +491,9 @@ body.is-static .topbar { background: rgba(var(--scrim), .97); border-bottom: 1px
       tools_2_title: "Création par le code et l'IA", tools_2_list: "After Effects piloté par code · HyperFrames · p5.brush · Whisper · ffmpeg · Runway · Adobe Firefly",
       tools_3_title: "Web et design", tools_3_list: "HTML · CSS · WordPress · Figma · Canva · GitHub Pages",
       projets_title: "JGC : Blog, Studio, Design",
-      projets_intro: "Quatre projets qui montrent ce que je sais faire : éditer du contenu exigeant, concevoir des interfaces utilisables, produire des formats audio et vidéo.",
-      proj_personal: "Projet personnel", proj_client: "Travaux clients",
+      projets_intro: "Cinq projets qui montrent ce que je sais faire : publier mes textes, éditer du contenu exigeant, concevoir des interfaces utilisables, produire des formats audio et vidéo.",
+      proj_personal: "Projet personnel", proj_client: "Travaux clients", proj_book: "Publication",
+      p0_sub: "Mon recueil de poésie bilingue, français et anglais, paru chez Books on Demand", p0_link: "Acheter le livre",
       p1_sub: "Un espace de réflexion littéraire et culturelle", p1_link: "Visiter le blog",
       p2_sub: "Hub créatif multimédia", p2_link: "Découvrir le studio",
       p3_title: "Wireframes et prototypes", p3_sub: "Conception UX pour projets éditoriaux",
@@ -534,8 +537,9 @@ body.is-static .topbar { background: rgba(var(--scrim), .97); border-bottom: 1px
       tools_2_title: "Code and AI driven creation", tools_2_list: "Code-automated After Effects · HyperFrames · p5.brush · Whisper · ffmpeg · Runway · Adobe Firefly",
       tools_3_title: "Web and design", tools_3_list: "HTML · CSS · WordPress · Figma · Canva · GitHub Pages",
       projets_title: "JGC: Blog, Studio, Design",
-      projets_intro: "Four projects that show what I do: editing demanding content, designing usable interfaces, producing audio and video formats.",
-      proj_personal: "Personal project", proj_client: "Client work",
+      projets_intro: "Five projects that show what I do: publishing my writing, editing demanding content, designing usable interfaces, producing audio and video formats.",
+      proj_personal: "Personal project", proj_client: "Client work", proj_book: "Publication",
+      p0_sub: "My bilingual poetry collection, French and English, published by Books on Demand", p0_link: "Buy the book",
       p1_sub: "A space for literary and cultural reflection", p1_link: "Visit the blog",
       p2_sub: "Multimedia creative hub", p2_link: "Discover the studio",
       p3_title: "Wireframes and prototypes", p3_sub: "UX design for editorial projects",
