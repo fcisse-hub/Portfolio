@@ -383,7 +383,7 @@ body.is-static .topbar { background: rgba(var(--scrim), .97); border-bottom: 1px
         <h2 data-i18n="projets_title"></h2>
         <p class="lede long" data-i18n="projets_intro"></p>
         <ul class="items">
-          <li><span class="item-cat" data-i18n="proj_book"></span><span class="item-name"><em>Un Brin de Misandrie</em></span><span class="item-sub" data-i18n="p0_sub"></span><a href="https://librairie.bod.fr/un-brin-de-misandrie-sabine-f-cisse-9782322603657" target="_blank" rel="noopener noreferrer" data-i18n="p0_link"></a></li>
+          <li><span class="item-cat" data-i18n="proj_book"></span><span class="item-name"><em>Un Brin de Misandrie</em></span><span class="item-sub" data-i18n="p0_sub"></span><a href="https://www.fnac.com/a23966984/Sabine-F-Cisse-Un-Brin-de-Misandrie" target="_blank" rel="noopener noreferrer" data-i18n="p0_link" data-i18n-href="p0_href"></a></li>
           <li><span class="item-cat" data-i18n="proj_personal"></span><span class="item-name"><em>The Chronicle of Evana</em></span><span class="item-sub" data-i18n="pe_sub"></span><a href="https://evana.sabinefcisse.com/" target="_blank" rel="noopener noreferrer" data-i18n="pe_link"></a></li>
           <li><span class="item-cat" data-i18n="proj_personal"></span><span class="item-name">JGC Blog</span><span class="item-sub" data-i18n="p1_sub"></span><a href="https://journalistgeocultures.com/" target="_blank" rel="noopener noreferrer" data-i18n="p1_link"></a></li>
           <li><span class="item-cat" data-i18n="proj_personal"></span><span class="item-name">JGC Studio</span><span class="item-sub" data-i18n="p2_sub"></span><a href="https://jgc-studio.com/" target="_blank" rel="noopener noreferrer" data-i18n="p2_link"></a></li>
@@ -494,7 +494,7 @@ body.is-static .topbar { background: rgba(var(--scrim), .97); border-bottom: 1px
       projets_title: "JGC : Blog, Studio, Design",
       projets_intro: "Six projets qui montrent ce que je sais faire : publier mes textes, éditer du contenu exigeant, concevoir des interfaces utilisables, produire des formats audio et vidéo.",
       proj_personal: "Projet personnel", proj_client: "Travaux clients", proj_book: "Publication",
-      p0_sub: "Mon recueil de poésie bilingue, français et anglais, paru chez Books on Demand", p0_link: "Acheter le livre",
+      p0_sub: "Mon recueil de poésie bilingue, français et anglais, paru chez Books on Demand", p0_link: "Acheter le livre", p0_href: "https://www.fnac.com/a23966984/Sabine-F-Cisse-Un-Brin-de-Misandrie",
       pe_sub: "Le site immersif de ma fiction : lecture au défilement et fiction audio, en anglais (version française à venir)", pe_link: "Entrer dans l'histoire",
       p1_sub: "Un espace de réflexion littéraire et culturelle", p1_link: "Visiter le blog",
       p2_sub: "Hub créatif multimédia", p2_link: "Découvrir le studio",
@@ -541,7 +541,7 @@ body.is-static .topbar { background: rgba(var(--scrim), .97); border-bottom: 1px
       projets_title: "JGC: Blog, Studio, Design",
       projets_intro: "Six projects that show what I do: publishing my writing, editing demanding content, designing usable interfaces, producing audio and video formats.",
       proj_personal: "Personal project", proj_client: "Client work", proj_book: "Publication",
-      p0_sub: "My bilingual poetry collection, French and English, published by Books on Demand", p0_link: "Buy the book",
+      p0_sub: "My bilingual poetry collection, French and English, published by Books on Demand", p0_link: "Buy the book", p0_href: "https://www.barnesandnoble.com/w/un-brin-de-misandrie-sabine-f-cissa-a-a/1152207890?ean=9782322603657",
       pe_sub: "The immersive site of my fiction: scroll-driven reading and audio drama, in English (French version coming soon)", pe_link: "Enter the story",
       p1_sub: "A space for literary and cultural reflection", p1_link: "Visit the blog",
       p2_sub: "Multimedia creative hub", p2_link: "Discover the studio",
@@ -669,6 +669,7 @@ body.is-static .topbar { background: rgba(var(--scrim), .97); border-bottom: 1px
       }
       if (d[k] != null) el.innerHTML = d[k];
     });
+    document.querySelectorAll("[data-i18n-href]").forEach(el => { el.href = d[el.getAttribute("data-i18n-href")]; });
     document.querySelectorAll("[data-i18n-ph]").forEach(el => { el.placeholder = d[el.getAttribute("data-i18n-ph")]; });
     document.querySelectorAll("[data-i18n-label]").forEach(el => { el.setAttribute("aria-label", d[el.getAttribute("data-i18n-label")]); });
     nav.setAttribute("aria-label", d.nav);
